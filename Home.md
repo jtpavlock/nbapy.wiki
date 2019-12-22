@@ -6,7 +6,7 @@ All data is returned as a pandas dataframe (check out the [starter docs](https:/
 from nbapy import game
 import pandas as pd
 
-game_id = '0021900017'
+game_id = '0021900017'  # taken from 'https://stats.nba.com/game/0021900017/'
 stats = pd.DataFrame(game.BoxScore(game_id).players_stats())
 ```
 
